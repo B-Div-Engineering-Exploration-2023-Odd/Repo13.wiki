@@ -1,6 +1,0 @@
-| QUESTIONS        |
-
-| ---------------- |  
-
-| PURPOSE OF BUYING|
-                                                            
