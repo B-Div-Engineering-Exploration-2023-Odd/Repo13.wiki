@@ -1,3 +1,3 @@
-| QUESTIONS
+| QUESTIONS        |
 
-| --------                               # ANSWERS                               FUNCTIONS      OBJECTIVES      CONSTRAINTS
+| -----------------|                                                             
