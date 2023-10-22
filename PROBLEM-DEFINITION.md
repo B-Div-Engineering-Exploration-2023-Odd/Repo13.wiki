@@ -15,10 +15,10 @@ https://1drv.ms/w/s!AmnremslINNDeaiMOwJQGKxvQns?e=AgDZ8t
 |7|What is the budget?| Should not exceed more than 6000.|||Budget-6000|
 |8|Do you need any indication to turn on/off?| Yes||Turn off/on|
 |9|Indication for objects to be picked and dropped?|yes||Sensing the objects to be picked|
-|10|Length Preference for monorail crane?| Not more than 2 ft||| length-ft|
+|10|Length Preference for monorail crane?| Not more than 2 ft||| length-2ft|
 # PROBLEM DEFINITION
-The of the crane must not exceed more than 2ft. Moreover, the budget provided is  The customer wants a monorail crane in his indoor manufacturing facility to stack goods, to increase productivity and to reduce manpower. But he can allocate only 2ft*4ft area. Plus, the height and length is only rupees. The boxes being picked and dropped is of 500g approximately and it’s size is 10*10*4(approx.). Therefore, the monorail crane going to be built will do the following functions:
-1)	Travel along a fixed path
+ The customer wants a monorail crane in his indoor manufacturing facility to stack goods, to increase productivity and to reduce manpower. But he can allocate only 2ft x 4ft area in his facility. Plus, the height and length of the crane must be of 2 ft only and must not exceed it. Moreover, the budget is only 6000 rupees. And the small boxes being picked and dropped is of 500 grams approximately and it’s size is 10 x 10 x 4(in cm). Therefore, the monorail crane going to be built will do the following functions:
+1)	Travel along a fixed path that is move from point A to point B.
 2)	Move forward and backward.
 3)	Do unloading/loading
 4)	Up and down motion
