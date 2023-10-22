@@ -16,3 +16,11 @@ https://1drv.ms/w/s!AmnremslINNDeaiMOwJQGKxvQns?e=AgDZ8t
 |8|Do you need any indication to turn on/off?| Yes||Turn off/on|
 |9|Indication for objects to be picked and dropped?|yes||Sensing the objects to be picked|
 |10|Length Preference for monorail crane?| Not more than 2 ft||| length-ft|
+# PROBLEM DEFINITION
+The of the crane must not exceed more than 2ft. Moreover, the budget provided is  The customer wants a monorail crane in his indoor manufacturing facility to stack goods, to increase productivity and to reduce manpower. But he can allocate only 2ft*4ft area. Plus, the height and length is only rupees. The boxes being picked and dropped is of 500g approximately and it’s size is 10*10*4(approx.). Therefore, the monorail crane going to be built will do the following functions:
+1)	Travel along a fixed path
+2)	Move forward and backward.
+3)	Do unloading/loading
+4)	Up and down motion
+5)	Indication to turn of/on
+6)	Sensing the goods to be picked.
