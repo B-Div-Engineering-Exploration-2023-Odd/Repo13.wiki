@@ -4,5 +4,6 @@
 |1)Power supply|Single Phase power supply|Hydraulic Power Supply|Battery Power supply|Solar Panel|
 |2)Forward/Backward movement|ball bearings|roller bearings|wheels|
 |3)Up/down movement|Induction motor|Synchronous motor|DC Series motor|DC shunt motor|
-|4)Loading/unloading|
-|5)Lifting mechanism|Eye hook|
+|4)Loading/unloading|Chain hoists|manual hoists|electrical hoists|wire hoists|
+|5)Lifting mechanism|Eye hook|Choke hook|single hook|standard grab hook|
+|6)Using sensors to pick the objects|Load cells|Electromagnetic sensors|
