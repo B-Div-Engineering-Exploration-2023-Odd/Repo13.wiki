@@ -1,4 +1,5 @@
 # MORPHOLOGICAL CHART
 |FUNCTIONS/SUBFUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---------|------|------|------|------|
-|1)Power supply|Single Phase power supply|Hydraulic Power Supply!![supply](https://www.bing.com/images/search?view=detailV2&ccid=UWQhwYGw&id=8FEAC64BF8932959F57A9AE543785986AC6E7682&thid=OIP.UWQhwYGwqhUSKY-kph-svwHaHa&mediaurl=https%3a%2f%2fwww.sclsystem.com.sg%2f2254-thickbox_default%2fsppc-single-phase-power-supply-50w.jpg&exph=800&expw=800&q=single+phase+power+supply+small&simid=607995802946982375&FORM=IRPRST&ck=688F74A3A1991A19D4255139161B0B13&selectedIndex=3&ajaxhist=0&ajaxserp=0)|Battery Power Supply|Solar P![supply](https://www.bing.com/images/search?view=detailV2&ccid=UWQhwYGw&id=8FEAC64BF8932959F57A9AE543785986AC6E7682&thid=OIP.UWQhwYGwqhUSKY-kph-svwHaHa&mediaurl=https%3a%2f%2fwww.sclsystem.com.sg%2f2254-thickbox_default%2fsppc-single-phase-power-supply-50w.jpg&exph=800&expw=800&q=single+phase+power+supply+small&simid=607995802946982375&FORM=IRPRST&ck=688F74A3A1991A19D4255139161B0B13&selectedIndex=3&ajaxhist=0&ajaxserp=0)anel Power Supply|
+|1)Power supply|Single Phase power supply|Hydraulic Power Supply|Battery Power supply|Solar Panel|
+|2)
