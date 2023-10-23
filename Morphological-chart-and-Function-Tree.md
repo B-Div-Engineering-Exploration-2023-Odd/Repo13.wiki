@@ -6,4 +6,4 @@
 |3)Up/down movement|Induction motor|Synchronous motor|DC Series motor|DC shunt motor|
 |4)Loading/unloading|Chain hoists|manual hoists|electrical hoists|wire hoists|
 |5)Lifting mechanism|Eye hook|Choke hook|single hook|standard grab hook|
-|6)Using sensors to pick the objects|Load cells|Electromagnetic sensors|
+|6)Using sensors to pick the objects|Load cells|Electromagnetic sensors|Capacitive sensors|Ultrasonic sensors|
