@@ -7,3 +7,5 @@
 |4)Loading/unloading|Chain hoists|manual hoists|electrical hoists|wire hoists|
 |5)Lifting mechanism|Eye hook|Choke hook|single hook|standard grab hook|
 |6)Using sensors to pick the objects|Load cells|Electromagnetic sensors|Capacitive sensors|Ultrasonic sensors|
+# FUNCTION TREE
+![](blob:https://web.whatsapp.com/24d8da68-3b88-462b-8c12-5d46c603707d)
