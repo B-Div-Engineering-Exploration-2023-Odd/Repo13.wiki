@@ -8,4 +8,4 @@
 |5)Lifting mechanism|Eye hook|Choke hook|single hook|standard grab hook|
 |6)Using sensors to pick the objects|Load cells|Electromagnetic sensors|Capacitive sensors|Ultrasonic sensors|
 # FUNCTION TREE
-blob:https://web.whatsapp.com/24d8da68-3b88-462b-8c12-5d46c603707d
+![FUNCTION TREE](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/e67bafc0-6c88-45f4-b225-e204e76cf054)
