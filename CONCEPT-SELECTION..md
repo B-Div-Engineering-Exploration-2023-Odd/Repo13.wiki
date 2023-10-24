@@ -1,4 +1,4 @@
-# CONCEPT SELCTION
+# CONCEPT SELCTION                                                     
 |FUNCTIONS/SUB FUNCTIONS|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|
 |-----------------------|---------|---------|---------|---------|
 |1)Power Supply|Battery Power Supply|
@@ -7,3 +7,7 @@
 |4)Loading/Unloading|Wire Hoist|
 |5)Lifting Mechanism|Single hook|
 |6)Using Sensor to pick the objects|Electromagnetic sensor|
+
+|Functions from user perspective|Functions from designer's perspective|
+|-------------------------------|-------------------------------------|
+|1)
