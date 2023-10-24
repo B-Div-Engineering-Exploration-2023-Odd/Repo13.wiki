@@ -10,4 +10,9 @@
 
 |Functions from user perspective|Functions from designer's perspective|
 |-------------------------------|-------------------------------------|
-|1)
+|1)Moving from point A to point B|Travelling along a fixed path|
+||Forward/Backward motion|
+||Up/Down motion|
+||Loading/Unloading|
+||Indication to turn off/on|
+||Sensing objects to be picked and dropped|
