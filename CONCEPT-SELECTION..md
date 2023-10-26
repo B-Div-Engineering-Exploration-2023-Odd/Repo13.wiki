@@ -16,3 +16,5 @@
 ||Loading/Unloading|
 ||Indication to turn off/on|
 ||Sensing objects to be picked and dropped|
+### CONCEPT 1
+![design 1(Trithi)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/3838d80a-8370-452c-b9be-ff007ed62f6d)
