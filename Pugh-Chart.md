@@ -18,7 +18,7 @@
 |Portability|9|Datum|--|-|
 |Use of standard Parts|10|Datum|+|+|
 |cost|7|Datum|+|++|
-|score|16|-2|
+|score|||16|-2|
 ### Design 2
 ![Karthik](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/d2a5462d-2b3f-42b2-a39d-7d772d2eaff8)
 ### Design 3
