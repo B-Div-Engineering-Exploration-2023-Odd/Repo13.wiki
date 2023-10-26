@@ -18,3 +18,5 @@
 ||Sensing objects to be picked and dropped|
 ### CONCEPT 1
 ![design 1(Trithi)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/3838d80a-8370-452c-b9be-ff007ed62f6d)
+### CONCEPT 2
+![Karthik](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/a61dbdf3-2bee-46e6-aa9d-f268f190d15a)
