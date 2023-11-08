@@ -31,3 +31,7 @@ Bill Of Materials
 |5|Wheels|||2|
 |6|Single beam|Acrylic sheet|2ft x 2ft x 2ft(approx)|1|
 |7|Jumper Wires|Off the self components|Male to female|20|
+
+### FLOWCHART
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/771be014-9b17-471e-a36b-df2a9be78076)
+
