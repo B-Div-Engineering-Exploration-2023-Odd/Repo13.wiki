@@ -1,5 +1,7 @@
 ### CIRCUIT DIAGRAM
-![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/7d85d40d-76a2-4341-83a1-80561d43ec5b)
+
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/b81e82d7-5efa-4360-96f4-a199590a0688)
+
 ### 3-D Model motor
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/412c293f-f71c-4195-8289-7f266b7f6de0)
 ### Single Beam
