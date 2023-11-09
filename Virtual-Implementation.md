@@ -1,9 +1,13 @@
 ### CIRCUIT DIAGRAM
 
-![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/b81e82d7-5efa-4360-96f4-a199590a0688)
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/251ba992-6aec-4cb0-ac11-6f1d17f183b0)
+
+
 
 ### 3-D Model motor
-![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/412c293f-f71c-4195-8289-7f266b7f6de0)
+
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/fadcbc6b-8e78-46f0-8db8-8f68acaef4a1)
+
 ### Single Beam
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/85a3f115-ff73-49b2-9129-74511e069c03)
 ### To fix the motors
