@@ -26,12 +26,15 @@
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/776d82ee-f95d-4dd2-9cd3-80aca7208093)
 ### Gear
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/7c372306-704d-448b-846c-6ce158bff97c)
+### Remote
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo13/assets/145642777/f863d98c-1b19-4989-8700-33d74eed4b55)
+
 
 Bill Of Materials
 |Sl no|Part Name|Name of Consumable|Specification|Quantity|
 |-----|---------|------------------|-------------|--------|
 |1|Arduino Mega|Off the self components|2560|1|
-|2|IR Sensor|Off the self components||6|
+|2|IR Sensor|Off the self components||3|
 |3|DC Motor|Off the self components|9-12V,90 rpm|2|
 |4|Stepper motor|||1|
 |5|Wheels|||2|
